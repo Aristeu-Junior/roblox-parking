@@ -1,0 +1,7 @@
+# Arte e arquivos extraídos de jogos de terceiros: nunca versionar
+*.xapk
+*.apk
+drparking4_extracted/
+drparking4_texturas/
+drparking4_class_inventory.txt
+*.blend1
